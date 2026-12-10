@@ -11,14 +11,18 @@ In addition to my professional interests, I am also an avid history buff. I am c
 
 #### Currently Reading
 
-[*Knotting the Banner: Ritual and Relationship in Daoist Practice*](https://www.jstor.org/stable/j.ctv16t66jn.1) by David J. Mozina
+[*Sex, Law, and Society in Late Imperial China*](https://www.sup.org/books/asian-studies/sex-law-and-society-late-imperial-china) by Matthew H. Sommer
 
-[*The Unwomanly Face of War: An Oral History of Women in World War II*](https://www.penguinrandomhouse.com/books/540744/the-unwomanly-face-of-war-by-svetlana-alexievich/) by Svetlana Alexievich
+[*Talons and Teeth: County Clerks and Runners in the Qing Dynasty*](https://www.sup.org/books/asian-studies/talons-and-teeth) by Bradly W. Reed
+
+[*Knotting the Banner: Ritual and Relationship in Daoist Practice*](https://www.jstor.org/stable/j.ctv16t66jn.1) by David J. Mozina
 
 [*The Cambridge History of China, Volume 5: The Sung Dynasty and its Precursors, 907–1279, Part 1*](https://doi.org/10.1017/CHOL9780521812481). Edited by Denis Twitchett and Paul Jakov Smith
 
 
 #### 2026
+
+[*The Unwomanly Face of War: An Oral History of Women in World War II*](https://www.penguinrandomhouse.com/books/540744/the-unwomanly-face-of-war-by-svetlana-alexievich/) by Svetlana Alexievich
 
 [*Fir and Empire: The Transformation of Forests in Early Modern China*](https://www.jstor.org/stable/j.ctv143mdn1.15) by Ian M. Miller
 
@@ -32,7 +36,7 @@ In addition to my professional interests, I am also an avid history buff. I am c
 
 [*The River, the Plain, and the State: An Environmental Drama in Northern Song China 1048-1128*](https://doi.org/10.1017/CBO9781316659298) by Ling Zhang
 
-[*The Fox Spirit, the Stone Maiden, and Other Transgender Histories from Late Imperial China*](https://www.jstor.org/stable/10.7312/somm21412) by Matthew Sommer
+[*The Fox Spirit, the Stone Maiden, and Other Transgender Histories from Late Imperial China*](https://www.jstor.org/stable/10.7312/somm21412) by Matthew H. Sommer
 
 [*Strike: Labor, Unions, and Resistance in the Roman Empire*](https://doi.org/10.2307/jj.23925643) by Sarah E. Bond
 
